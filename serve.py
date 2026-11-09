@@ -22,6 +22,7 @@ APP_DIR = os.path.join(PROJECT, "app")
 WEATHER = os.path.join(PROJECT, "weather-collect.py")
 GEN = os.path.join(PROJECT, "generate-txt.py")
 PICK = os.path.join(PROJECT, "pick-quote.py")
+PY = "/opt/homebrew/bin/python3"
 
 LOCK = threading.Lock()
 
@@ -30,12 +31,12 @@ def collect() -> bool:
     """实时采集。返回 True 表示 data.txt/data.js 已就绪（无论新生成还是上次残留）。"""
     try:
         subprocess.run(
-            ["python3", PICK],
+            [PY, PICK],
             timeout=15, check=False,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         subprocess.run(
-            ["/bin/bash", "-lc", f"python3 {WEATHER}"],
+            ["/bin/bash", "-lc", f"{PY} {WEATHER}"],
             timeout=30, check=False,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
@@ -45,12 +46,12 @@ def collect() -> bool:
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         subprocess.run(
-            ["python3", GEN],
+            [PY, GEN],
             timeout=30, check=False,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
         subprocess.run(
-            ["python3", os.path.join(PROJECT, "generate-js.py")],
+            [PY, os.path.join(PROJECT, "generate-js.py")],
             timeout=30, check=False,
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
         )
