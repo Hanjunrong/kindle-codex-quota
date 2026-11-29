@@ -1,21 +1,21 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-29T15:13:10.101+08:00",
+  "updatedAt": "2026-11-29T15:24:10.021+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4,
-    "feelsLikeC": 0,
-    "humidity": 36,
-    "windKph": 15,
-    "windDir": "西南风",
+    "tempC": 6,
+    "feelsLikeC": 3,
+    "humidity": 35,
+    "windKph": 14,
+    "windDir": "南西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-11-28T22:57:07.093+08:00",
-    "fetchedAt": "2026-11-29T15:13:10.101+08:00",
+    "observedAt": "2026-11-29T15:21:07.698+08:00",
+    "fetchedAt": "2026-11-29T15:24:10.021+08:00",
     "error": null
   },
   "quote": {
-    "text": "专注当下，答案往往藏在过程里。",
+    "text": "与其抱怨天黑，不如点亮一盏灯。",
     "source": "佚名"
   },
   "sources": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-11-29T15:13:09.482+08:00",
+      "fetchedAt": "2026-11-29T15:24:09.437+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@ window.DASH_DATA = {
       "fetchedAt": "2026-11-26T16:54:09.026+08:00",
       "error": "codex account authentication required to read rate limits",
       "stale": true,
-      "lastAttemptAt": "2026-11-29T15:13:09.484+08:00"
+      "lastAttemptAt": "2026-11-29T15:24:09.438+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-11-29T15:13:09.489+08:00",
+      "fetchedAt": "2026-11-29T15:24:09.443+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-29T15:13:09.489+08:00",
+      "fetchedAt": "2026-11-29T15:24:09.444+08:00",
       "error": "未启用",
       "disabled": true
     }
