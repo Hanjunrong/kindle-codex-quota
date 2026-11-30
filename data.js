@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-11-30T18:21:09.981+08:00",
+  "updatedAt": "2026-11-30T18:32:09.857+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "北西北风",
     "place": "北京朝阳",
     "observedAt": "2026-11-30T15:21:07.245+08:00",
-    "fetchedAt": "2026-11-30T18:21:09.981+08:00",
+    "fetchedAt": "2026-11-30T18:32:09.857+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-11-30T18:21:09.829+08:00",
+      "fetchedAt": "2026-11-30T18:32:09.810+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@ window.DASH_DATA = {
       "fetchedAt": "2026-11-26T16:54:09.026+08:00",
       "error": "codex account authentication required to read rate limits",
       "stale": true,
-      "lastAttemptAt": "2026-11-30T18:21:09.830+08:00"
+      "lastAttemptAt": "2026-11-30T18:32:09.811+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-11-30T18:21:09.835+08:00",
+      "fetchedAt": "2026-11-30T18:32:09.816+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-11-30T18:21:09.835+08:00",
+      "fetchedAt": "2026-11-30T18:32:09.816+08:00",
       "error": "未启用",
       "disabled": true
     }
