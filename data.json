@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-01T19:39:10.861+08:00",
+  "updatedAt": "2026-12-01T19:50:10.906+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
     "tempC": 5,
     "feelsLikeC": 2,
-    "humidity": 37,
-    "windKph": 8,
-    "windDir": "东东南风",
+    "humidity": 38,
+    "windKph": 6,
+    "windDir": "东风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-01T19:39:07.081+08:00",
-    "fetchedAt": "2026-12-01T19:39:10.862+08:00",
+    "observedAt": "2026-12-01T19:48:06.961+08:00",
+    "fetchedAt": "2026-12-01T19:50:10.906+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:39:10.209+08:00",
+      "fetchedAt": "2026-12-01T19:50:10.328+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@
       "fetchedAt": "2026-12-01T19:18:07.541+08:00",
       "error": "failed to fetch codex rate limits: GET https://chatgpt.com/backend-api/wham/usage failed: 401 Unauthorized; content-type=text/plain; body={\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"ty",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T19:39:10.210+08:00"
+      "lastAttemptAt": "2026-12-01T19:50:10.329+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:39:10.215+08:00",
+      "fetchedAt": "2026-12-01T19:50:10.333+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:39:10.215+08:00",
+      "fetchedAt": "2026-12-01T19:50:10.333+08:00",
       "error": "未启用",
       "disabled": true
     }
