@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T21:18:10.947+08:00",
+  "updatedAt": "2026-12-01T21:29:12.259+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 12,
     "windDir": "东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-01T21:18:07.258+08:00",
-    "fetchedAt": "2026-12-01T21:18:10.948+08:00",
+    "observedAt": "2026-12-01T21:24:07.316+08:00",
+    "fetchedAt": "2026-12-01T21:29:12.263+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-01T21:18:10.284+08:00",
+      "fetchedAt": "2026-12-01T21:29:10.279+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,25 +33,23 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 24,
-          "resetAt": "2026-12-01T23:20:42.000+08:00"
+          "usedPct": 27,
+          "resetAt": "2026-12-01T23:20:43.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-08T18:20:42.000+08:00"
+          "resetAt": "2026-12-08T18:20:43.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:18:07.541+08:00",
-      "error": "failed to fetch codex rate limits: GET https://chatgpt.com/backend-api/wham/usage failed: 401 Unauthorized; content-type=text/plain; body={\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"ty",
-      "stale": true,
-      "lastAttemptAt": "2026-12-01T21:18:10.285+08:00"
+      "fetchedAt": "2026-12-01T21:29:10.281+08:00",
+      "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-01T21:18:10.290+08:00",
+      "fetchedAt": "2026-12-01T21:29:10.285+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T21:18:10.290+08:00",
+      "fetchedAt": "2026-12-01T21:29:10.286+08:00",
       "error": "未启用",
       "disabled": true
     }
