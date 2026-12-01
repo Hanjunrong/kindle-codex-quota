@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:23:11.346+08:00",
+  "updatedAt": "2026-12-01T20:34:11.319+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
     "tempC": 5,
     "feelsLikeC": 1,
-    "humidity": 35,
-    "windKph": 6,
-    "windDir": "东风",
+    "humidity": 34,
+    "windKph": 9,
+    "windDir": "东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-01T20:21:07.061+08:00",
-    "fetchedAt": "2026-12-01T20:23:11.347+08:00",
+    "observedAt": "2026-12-01T20:33:07.338+08:00",
+    "fetchedAt": "2026-12-01T20:34:11.319+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:23:10.337+08:00",
+      "fetchedAt": "2026-12-01T20:34:10.189+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-01T19:18:07.541+08:00",
       "error": "failed to fetch codex rate limits: GET https://chatgpt.com/backend-api/wham/usage failed: 401 Unauthorized; content-type=text/plain; body={\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"ty",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T20:23:10.338+08:00"
+      "lastAttemptAt": "2026-12-01T20:34:10.191+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:23:10.342+08:00",
+      "fetchedAt": "2026-12-01T20:34:10.195+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:23:10.342+08:00",
+      "fetchedAt": "2026-12-01T20:34:10.195+08:00",
       "error": "未启用",
       "disabled": true
     }
