@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T19:17:11.913+08:00",
+  "updatedAt": "2026-12-01T19:28:11.411+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 9,
     "windDir": "东东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-01T19:15:08.057+08:00",
-    "fetchedAt": "2026-12-01T19:17:11.913+08:00",
+    "observedAt": "2026-12-01T19:27:07.055+08:00",
+    "fetchedAt": "2026-12-01T19:28:11.411+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:17:10.296+08:00",
+      "fetchedAt": "2026-12-01T19:28:10.323+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,24 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 24,
-          "resetAt": "2026-12-01T23:20:43.000+08:00"
+          "resetAt": "2026-12-01T23:20:42.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 4,
-          "resetAt": "2026-12-08T18:20:43.000+08:00"
+          "resetAt": "2026-12-08T18:20:42.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-01T19:17:10.297+08:00",
-      "error": null
+      "fetchedAt": "2026-12-01T19:18:07.541+08:00",
+      "error": "failed to fetch codex rate limits: GET https://chatgpt.com/backend-api/wham/usage failed: 401 Unauthorized; content-type=text/plain; body={\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"ty",
+      "stale": true,
+      "lastAttemptAt": "2026-12-01T19:28:10.324+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-01T19:17:10.301+08:00",
+      "fetchedAt": "2026-12-01T19:28:10.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T19:17:10.301+08:00",
+      "fetchedAt": "2026-12-01T19:28:10.329+08:00",
       "error": "未启用",
       "disabled": true
     }
