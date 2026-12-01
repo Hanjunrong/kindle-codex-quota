@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-01T20:56:11.145+08:00",
+  "updatedAt": "2026-12-01T21:07:10.981+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": 5,
     "feelsLikeC": 1,
     "humidity": 35,
-    "windKph": 10,
+    "windKph": 11,
     "windDir": "东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-01T20:54:07.310+08:00",
-    "fetchedAt": "2026-12-01T20:56:11.145+08:00",
+    "observedAt": "2026-12-01T21:06:07.336+08:00",
+    "fetchedAt": "2026-12-01T21:07:10.981+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:56:10.245+08:00",
+      "fetchedAt": "2026-12-01T21:07:10.277+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@ window.DASH_DATA = {
       "fetchedAt": "2026-12-01T19:18:07.541+08:00",
       "error": "failed to fetch codex rate limits: GET https://chatgpt.com/backend-api/wham/usage failed: 401 Unauthorized; content-type=text/plain; body={\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"ty",
       "stale": true,
-      "lastAttemptAt": "2026-12-01T20:56:10.246+08:00"
+      "lastAttemptAt": "2026-12-01T21:07:10.278+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-01T20:56:10.250+08:00",
+      "fetchedAt": "2026-12-01T21:07:10.284+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-01T20:56:10.250+08:00",
+      "fetchedAt": "2026-12-01T21:07:10.284+08:00",
       "error": "未启用",
       "disabled": true
     }
