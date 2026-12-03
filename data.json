@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T15:28:12.018+08:00",
+  "updatedAt": "2026-12-03T15:39:13.391+08:00",
   "weather": {
     "ok": true,
-    "description": "晴",
-    "iconKey": "clear",
+    "description": "多云",
+    "iconKey": "cloudy",
     "tempC": 6,
     "feelsLikeC": 2,
-    "humidity": 24,
-    "windKph": 28,
-    "windDir": "南东南风",
+    "humidity": 25,
+    "windKph": 31,
+    "windDir": "南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-03T15:27:11.698+08:00",
-    "fetchedAt": "2026-12-03T15:28:12.018+08:00",
+    "observedAt": "2026-12-03T15:39:10.808+08:00",
+    "fetchedAt": "2026-12-03T15:39:13.391+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-03T15:28:10.903+08:00",
+      "fetchedAt": "2026-12-03T15:39:10.997+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,22 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-03T20:28:11.000+08:00"
+          "resetAt": "2026-12-03T20:39:12.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 62,
-          "resetAt": "2026-12-09T15:58:45.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-10T15:39:12.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T15:28:10.905+08:00",
+      "fetchedAt": "2026-12-03T15:39:10.998+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-03T15:28:10.909+08:00",
+      "fetchedAt": "2026-12-03T15:39:11.002+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T15:28:10.909+08:00",
+      "fetchedAt": "2026-12-03T15:39:11.002+08:00",
       "error": "未启用",
       "disabled": true
     }
