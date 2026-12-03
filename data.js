@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-03T23:54:12.668+08:00",
+  "updatedAt": "2026-12-04T00:05:12.397+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -11,19 +11,19 @@ window.DASH_DATA = {
     "windDir": "南风",
     "place": "北京朝阳",
     "observedAt": "2026-12-03T18:42:10.789+08:00",
-    "fetchedAt": "2026-12-03T23:54:12.668+08:00",
+    "fetchedAt": "2026-12-04T00:05:12.398+08:00",
     "error": null
   },
   "quote": {
-    "text": "重要的东西，用眼睛是看不见的。",
-    "source": "圣·埃克苏佩里《小王子》"
+    "text": "千里之行，始于足下。",
+    "source": "《道德经》"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-03T23:54:11.125+08:00",
+      "fetchedAt": "2026-12-04T00:05:11.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-10T16:05:03.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-03T23:54:11.126+08:00",
+      "fetchedAt": "2026-12-04T00:05:11.099+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-03T23:54:11.130+08:00",
+      "fetchedAt": "2026-12-04T00:05:11.103+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-03T23:54:11.130+08:00",
+      "fetchedAt": "2026-12-04T00:05:11.103+08:00",
       "error": "未启用",
       "disabled": true
     }
