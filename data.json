@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-04T23:55:12.784+08:00",
+  "updatedAt": "2026-12-05T00:06:12.741+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
     "tempC": 3,
     "feelsLikeC": 0,
-    "humidity": 54,
+    "humidity": 55,
     "windKph": 22,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-04T23:54:08.369+08:00",
-    "fetchedAt": "2026-12-04T23:55:12.785+08:00",
+    "observedAt": "2026-12-05T00:06:08.424+08:00",
+    "fetchedAt": "2026-12-05T00:06:12.741+08:00",
     "error": null
   },
   "quote": {
-    "text": "千里之行，始于足下。",
-    "source": "《道德经》"
+    "text": "锲而不舍，金石可镂。",
+    "source": "荀子《劝学》"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-04T23:55:11.603+08:00",
+      "fetchedAt": "2026-12-05T00:06:11.609+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-10T16:05:03.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-04T23:55:11.605+08:00",
+      "fetchedAt": "2026-12-05T00:06:11.610+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-04T23:55:11.609+08:00",
+      "fetchedAt": "2026-12-05T00:06:11.614+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-04T23:55:11.609+08:00",
+      "fetchedAt": "2026-12-05T00:06:11.614+08:00",
       "error": "未启用",
       "disabled": true
     }
