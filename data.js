@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-06T22:31:06.774+08:00",
+  "updatedAt": "2026-12-06T22:42:07.122+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -11,7 +11,7 @@ window.DASH_DATA = {
     "windDir": "西南风",
     "place": "北京朝阳",
     "observedAt": "2026-12-05T10:06:09.918+08:00",
-    "fetchedAt": "2026-12-06T22:31:06.774+08:00",
+    "fetchedAt": "2026-12-06T22:42:07.122+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-06T22:31:05.741+08:00",
+      "fetchedAt": "2026-12-06T22:42:05.905+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 59,
+          "usedPct": 83,
           "resetAt": "2026-12-07T01:31:09.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 94,
+          "usedPct": 98,
           "resetAt": "2026-12-10T16:05:03.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-06T22:31:05.743+08:00",
+      "fetchedAt": "2026-12-06T22:42:05.906+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-06T22:31:05.746+08:00",
+      "fetchedAt": "2026-12-06T22:42:05.910+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-06T22:31:05.746+08:00",
+      "fetchedAt": "2026-12-06T22:42:05.910+08:00",
       "error": "未启用",
       "disabled": true
     }
