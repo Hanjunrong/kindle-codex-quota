@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:21:06.953+08:00",
+  "updatedAt": "2026-12-07T11:32:06.865+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -11,7 +11,7 @@
     "windDir": "西南风",
     "place": "北京朝阳",
     "observedAt": "2026-12-05T10:06:09.918+08:00",
-    "fetchedAt": "2026-12-07T11:21:06.953+08:00",
+    "fetchedAt": "2026-12-07T11:32:06.865+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-07T11:21:05.864+08:00",
+      "fetchedAt": "2026-12-07T11:32:05.805+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 84,
+          "usedPct": 98,
           "resetAt": "2026-12-07T14:57:40.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 32,
+          "usedPct": 34,
           "resetAt": "2026-12-13T23:56:51.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-07T11:21:05.865+08:00",
+      "fetchedAt": "2026-12-07T11:32:05.806+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-07T11:21:05.869+08:00",
+      "fetchedAt": "2026-12-07T11:32:05.811+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-07T11:21:05.869+08:00",
+      "fetchedAt": "2026-12-07T11:32:05.811+08:00",
       "error": "未启用",
       "disabled": true
     }
