@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T00:24:36.036+08:00",
+  "updatedAt": "2026-12-11T00:35:36.084+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -6,
     "feelsLikeC": -11,
-    "humidity": 58,
-    "windKph": 26,
+    "humidity": 59,
+    "windKph": 24,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-11T00:24:10.510+08:00",
-    "fetchedAt": "2026-12-11T00:24:36.036+08:00",
+    "observedAt": "2026-12-11T00:33:10.851+08:00",
+    "fetchedAt": "2026-12-11T00:35:36.084+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-11T00:24:34.177+08:00",
+      "fetchedAt": "2026-12-11T00:35:34.228+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,22 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T05:24:35.000+08:00"
+          "resetAt": "2026-12-11T05:35:35.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 100,
-          "resetAt": "2026-12-13T23:56:51.000+08:00"
+          "resetAt": "2026-12-13T23:56:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T00:24:34.178+08:00",
+      "fetchedAt": "2026-12-11T00:35:34.229+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-11T00:24:34.182+08:00",
+      "fetchedAt": "2026-12-11T00:35:34.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T00:24:34.182+08:00",
+      "fetchedAt": "2026-12-11T00:35:34.233+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -76,10 +76,10 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T05:24:36.000+08:00"
+          "resetAt": "2026-12-11T05:34:01.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T00:24:34.182+08:00",
+      "fetchedAt": "2026-12-11T00:35:34.233+08:00",
       "error": null
     }
   }
