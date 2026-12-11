@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T22:02:46.617+08:00",
+  "updatedAt": "2026-12-11T22:13:42.953+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 9,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-11T22:00:40.075+08:00",
-    "fetchedAt": "2026-12-11T22:02:46.617+08:00",
+    "observedAt": "2026-12-11T22:12:40.039+08:00",
+    "fetchedAt": "2026-12-11T22:13:42.954+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-11T22:02:34.524+08:00",
+      "fetchedAt": "2026-12-11T22:13:34.484+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T03:02:46.000+08:00"
+          "resetAt": "2026-12-12T03:13:42.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-13T23:56:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T22:02:34.525+08:00",
+      "fetchedAt": "2026-12-11T22:13:34.486+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-11T22:02:34.529+08:00",
+      "fetchedAt": "2026-12-11T22:13:34.490+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T22:02:34.529+08:00",
+      "fetchedAt": "2026-12-11T22:13:34.490+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,7 +69,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "周",
-          "usedPct": 62.2,
+          "usedPct": 62.1,
           "resetAt": "2026-12-17T15:10:50.000+08:00",
           "group": "Gemini Models"
         },
@@ -80,7 +80,7 @@ window.DASH_DATA = {
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-11T22:02:34.529+08:00",
+      "fetchedAt": "2026-12-11T22:13:34.490+08:00",
       "error": null
     }
   }
