@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T02:48:42.525+08:00",
+  "updatedAt": "2026-12-12T02:59:44.066+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 16,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-12T02:48:40.094+08:00",
-    "fetchedAt": "2026-12-12T02:48:42.525+08:00",
+    "observedAt": "2026-12-12T02:57:40.090+08:00",
+    "fetchedAt": "2026-12-12T02:59:44.067+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-12T02:48:34.534+08:00",
+      "fetchedAt": "2026-12-12T02:59:34.639+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T07:48:42.000+08:00"
+          "resetAt": "2026-12-12T07:59:43.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-13T23:56:51.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T02:48:34.535+08:00",
+      "fetchedAt": "2026-12-12T02:59:34.640+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-12T02:48:34.539+08:00",
+      "fetchedAt": "2026-12-12T02:59:34.644+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T02:48:34.539+08:00",
+      "fetchedAt": "2026-12-12T02:59:34.644+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -76,11 +76,11 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T07:48:39.000+08:00",
+          "resetAt": "2026-12-12T07:59:39.000+08:00",
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-12T02:48:34.539+08:00",
+      "fetchedAt": "2026-12-12T02:59:34.644+08:00",
       "error": null
     }
   }
