@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:52:42.131+08:00",
+  "updatedAt": "2026-12-11T13:03:41.670+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -7,11 +7,11 @@
     "tempC": -5,
     "feelsLikeC": -8,
     "humidity": 56,
-    "windKph": 7,
+    "windKph": 6,
     "windDir": "东东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-11T12:51:39.928+08:00",
-    "fetchedAt": "2026-12-11T12:52:42.132+08:00",
+    "observedAt": "2026-12-11T13:03:39.924+08:00",
+    "fetchedAt": "2026-12-11T13:03:41.670+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-11T12:52:34.514+08:00",
+      "fetchedAt": "2026-12-11T13:03:34.534+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,22 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T17:52:42.000+08:00"
+          "resetAt": "2026-12-11T18:03:41.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 100,
-          "resetAt": "2026-12-13T23:56:52.000+08:00"
+          "resetAt": "2026-12-13T23:56:51.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T12:52:34.515+08:00",
+      "fetchedAt": "2026-12-11T13:03:34.535+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-11T12:52:34.519+08:00",
+      "fetchedAt": "2026-12-11T13:03:34.539+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T12:52:34.519+08:00",
+      "fetchedAt": "2026-12-11T13:03:34.539+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -80,7 +80,7 @@
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-11T12:52:34.519+08:00",
+      "fetchedAt": "2026-12-11T13:03:34.539+08:00",
       "error": null
     }
   }
