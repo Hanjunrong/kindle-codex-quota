@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-11T19:17:43.638+08:00",
+  "updatedAt": "2026-12-11T19:28:41.957+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 1,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-11T19:15:39.946+08:00",
-    "fetchedAt": "2026-12-11T19:17:43.638+08:00",
+    "observedAt": "2026-12-11T19:27:39.933+08:00",
+    "fetchedAt": "2026-12-11T19:28:41.958+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:17:34.492+08:00",
+      "fetchedAt": "2026-12-11T19:28:34.376+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-12T00:17:43.000+08:00"
+          "resetAt": "2026-12-12T00:28:41.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-13T23:56:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T19:17:34.493+08:00",
+      "fetchedAt": "2026-12-11T19:28:34.377+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-11T19:17:34.497+08:00",
+      "fetchedAt": "2026-12-11T19:28:34.381+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T19:17:34.497+08:00",
+      "fetchedAt": "2026-12-11T19:28:34.381+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -75,12 +75,12 @@ window.DASH_DATA = {
         },
         {
           "name": "5小时",
-          "usedPct": 0,
+          "usedPct": 1,
           "resetAt": "2026-12-12T00:17:18.000+08:00",
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-11T19:17:34.497+08:00",
+      "fetchedAt": "2026-12-11T19:28:34.381+08:00",
       "error": null
     }
   }
