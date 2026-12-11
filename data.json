@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T16:43:43.411+08:00",
+  "updatedAt": "2026-12-11T16:54:42.640+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -5,
     "feelsLikeC": -8,
-    "humidity": 65,
-    "windKph": 3,
-    "windDir": "南风",
+    "humidity": 66,
+    "windKph": 2,
+    "windDir": "南西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-11T16:42:39.865+08:00",
-    "fetchedAt": "2026-12-11T16:43:43.411+08:00",
+    "observedAt": "2026-12-11T16:54:39.930+08:00",
+    "fetchedAt": "2026-12-11T16:54:42.640+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:43:34.364+08:00",
+      "fetchedAt": "2026-12-11T16:54:34.402+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-11T21:43:43.000+08:00"
+          "resetAt": "2026-12-11T21:54:42.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-13T23:56:52.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-11T16:43:34.365+08:00",
+      "fetchedAt": "2026-12-11T16:54:34.403+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-11T16:43:34.369+08:00",
+      "fetchedAt": "2026-12-11T16:54:34.407+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-11T16:43:34.369+08:00",
+      "fetchedAt": "2026-12-11T16:54:34.407+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -80,7 +80,7 @@
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-11T16:43:34.369+08:00",
+      "fetchedAt": "2026-12-11T16:54:34.408+08:00",
       "error": null
     }
   }
