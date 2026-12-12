@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-12T16:00:46.394+08:00",
+  "updatedAt": "2026-12-12T16:11:49.459+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 3,
     "windDir": "南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-12T16:00:12.942+08:00",
-    "fetchedAt": "2026-12-12T16:00:46.394+08:00",
+    "observedAt": "2026-12-12T16:09:13.439+08:00",
+    "fetchedAt": "2026-12-12T16:11:49.459+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-12T16:00:35.823+08:00",
+      "fetchedAt": "2026-12-12T16:11:35.858+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 9,
+          "usedPct": 11,
           "resetAt": "2026-12-12T17:57:35.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 1,
+          "usedPct": 2,
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T16:00:35.824+08:00",
+      "fetchedAt": "2026-12-12T16:11:35.859+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-12T16:00:35.828+08:00",
+      "fetchedAt": "2026-12-12T16:11:35.862+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T16:00:35.828+08:00",
+      "fetchedAt": "2026-12-12T16:11:35.862+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -80,7 +80,7 @@ window.DASH_DATA = {
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-12T16:00:35.828+08:00",
+      "fetchedAt": "2026-12-12T16:11:35.862+08:00",
       "error": null
     }
   }
