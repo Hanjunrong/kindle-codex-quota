@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:53:45.108+08:00",
+  "updatedAt": "2026-12-13T00:04:46.253+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -7,23 +7,23 @@
     "tempC": -6,
     "feelsLikeC": -10,
     "humidity": 87,
-    "windKph": 11,
+    "windKph": 12,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-12T23:51:07.370+08:00",
-    "fetchedAt": "2026-12-12T23:53:45.108+08:00",
+    "observedAt": "2026-12-13T00:03:07.094+08:00",
+    "fetchedAt": "2026-12-13T00:04:46.253+08:00",
     "error": null
   },
   "quote": {
-    "text": "沉舟侧畔千帆过，病树前头万木春。",
-    "source": "刘禹锡"
+    "text": "玉经琢磨多成器，剑拔沉埋便倚天。",
+    "source": "王定保"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-12T23:53:35.752+08:00",
+      "fetchedAt": "2026-12-13T00:04:35.790+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 34,
+          "usedPct": 44,
           "resetAt": "2026-12-13T04:28:08.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 23,
-          "resetAt": "2026-12-19T12:57:36.000+08:00"
+          "usedPct": 24,
+          "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T23:53:35.753+08:00",
+      "fetchedAt": "2026-12-13T00:04:35.792+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-12T23:53:35.758+08:00",
+      "fetchedAt": "2026-12-13T00:04:35.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T23:53:35.758+08:00",
+      "fetchedAt": "2026-12-13T00:04:35.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-12T23:53:35.758+08:00",
+      "fetchedAt": "2026-12-13T00:04:35.796+08:00",
       "error": null
     }
   }
