@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:27:44.409+08:00",
+  "updatedAt": "2026-12-12T15:38:58.903+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -7,11 +7,11 @@
     "tempC": -2,
     "feelsLikeC": -5,
     "humidity": 72,
-    "windKph": 7,
+    "windKph": 5,
     "windDir": "南西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-12T15:27:13.274+08:00",
-    "fetchedAt": "2026-12-12T15:27:44.409+08:00",
+    "observedAt": "2026-12-12T15:36:12.506+08:00",
+    "fetchedAt": "2026-12-12T15:38:58.903+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-12T15:27:35.868+08:00",
+      "fetchedAt": "2026-12-12T15:38:35.858+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,16 @@
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-12T15:27:35.869+08:00",
-      "error": null
+      "fetchedAt": "2026-12-12T15:36:12.774+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-12T15:38:35.860+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-12T15:27:35.872+08:00",
+      "fetchedAt": "2026-12-12T15:38:35.863+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-12T15:27:35.872+08:00",
+      "fetchedAt": "2026-12-12T15:38:35.863+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,7 +71,7 @@
       "windows": [
         {
           "name": "周",
-          "usedPct": 70.2,
+          "usedPct": 69.7,
           "resetAt": "2026-12-17T15:10:50.000+08:00",
           "group": "Gemini Models"
         },
@@ -80,7 +82,7 @@
           "group": "Gemini Models"
         }
       ],
-      "fetchedAt": "2026-12-12T15:27:35.872+08:00",
+      "fetchedAt": "2026-12-12T15:38:35.863+08:00",
       "error": null
     }
   }
