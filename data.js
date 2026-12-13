@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-13T19:19:58.041+08:00",
+  "updatedAt": "2026-12-13T19:30:59.179+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -3,
-    "feelsLikeC": -7,
-    "humidity": 49,
-    "windKph": 27,
-    "windDir": "北风",
+    "feelsLikeC": -8,
+    "humidity": 48,
+    "windKph": 28,
+    "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-13T19:18:11.133+08:00",
-    "fetchedAt": "2026-12-13T19:19:58.042+08:00",
+    "observedAt": "2026-12-13T19:30:10.890+08:00",
+    "fetchedAt": "2026-12-13T19:30:59.179+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-13T19:19:38.344+08:00",
+      "fetchedAt": "2026-12-13T19:30:37.510+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,16 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T19:19:38.359+08:00",
-      "error": null
+      "fetchedAt": "2026-12-13T19:30:12.496+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-13T19:30:37.514+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-13T19:19:38.459+08:00",
+      "fetchedAt": "2026-12-13T19:30:37.555+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T19:19:38.460+08:00",
+      "fetchedAt": "2026-12-13T19:30:37.556+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +96,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-13T19:19:38.460+08:00",
+      "fetchedAt": "2026-12-13T19:30:37.557+08:00",
       "error": null
     }
   }
