@@ -341,6 +341,7 @@
       updateQuotaCard('cardClaude', data.sources.claude);
       updateQuotaCard('cardCodex', data.sources.codex);
       updateQuotaCard('cardKimi', data.sources.kimi);
+      updateQuotaCard('cardGoogle', data.sources.google);
       updateBalance(data.sources.deepseek);
       updateQuote(data.quote);
       relativeNode = ui.find('relTime');

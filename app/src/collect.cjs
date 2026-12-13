@@ -6,6 +6,7 @@ const { collectClaude } = require('./collectors/claude.cjs');
 const { collectCodex } = require('./collectors/codex.cjs');
 const { collectDeepSeek } = require('./collectors/deepseek.cjs');
 const { collectKimi } = require('./collectors/kimi.cjs');
+const { collectGoogle } = require('./collectors/google.cjs');
 const { ROOT, loadConfig } = require('./lib/config.cjs');
 const {
   isoBeijing,
@@ -14,7 +15,7 @@ const {
   writeAtomic,
 } = require('./lib/common.cjs');
 
-const SOURCE_NAMES = ['claude', 'codex', 'kimi', 'deepseek'];
+const SOURCE_NAMES = ['claude', 'codex', 'kimi', 'deepseek', 'google'];
 
 function readQuote(filePath) {
   if (!filePath) return null;
@@ -142,23 +143,34 @@ function demoSnapshot() {
         fetchedAt: now,
         error: null,
       },
+      google: {
+        ok: true,
+        label: 'Google',
+        windows: [
+          { name: '周', usedPct: 45, resetAt: null, detailText: '↻ 每周重置' },
+          { name: '5小时', usedPct: 12, resetAt: afterHours(5) },
+        ],
+        fetchedAt: now,
+        error: null,
+      },
     },
   };
 }
 
 async function realSnapshot(config) {
   const providers = config.providers || {};
-  const [claude, codex, kimi, deepseek] = await Promise.all([
+  const [claude, codex, kimi, deepseek, google] = await Promise.all([
     collectClaude(providers.claude),
     collectCodex(providers.codex),
     collectKimi(providers.kimi),
     collectDeepSeek(providers.deepseek),
+    collectGoogle(providers.google),
   ]);
   return {
     updatedAt: isoBeijing(),
     weather: readWeather(config.weatherFile),
     quote: readQuote(config.quoteFile),
-    sources: { claude, codex, kimi, deepseek },
+    sources: { claude, codex, kimi, deepseek, google },
   };
 }
 

@@ -1,0 +1,1 @@
+window.DASH_QUOTA_SERVER = 1;

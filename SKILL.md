@@ -14,17 +14,18 @@ description: Kindle PW3 越狱下把 kindle-ai-quota-dashboard 部署到电子�
 ```
 Mac 端 lived server (:8000，请求时实时采集 + 上次数据回退)
    │  HTTP /data.js  (JSONP window.DASH_DATA)
-Kindle WAF app (file:/// 一个精简单页)  -- 通过 192.168.0.100-110 依次重试找到 Mac
+Kindle WAF app (file:/// 一个精简单页)  -- 先探测 MacBook-Pro.local，再依次回退局域网地址
    │  用 trick: 覆盖 store 缓存 → 重启 store → 打开 store 入口
 ```
 
 ## 部署文件（/Volumes/Kindle 挂载视角）
 - 应用目录：`/mnt/us/apps/kindle-ai-quota-dashboard/`
-  - `index.html` —— 精简块布局单页（勿用 grid/flex，见踩坑）
-  - `dashboard-runtime.js` —— 渲染逻辑 + IP 依次重试 + 记住成功 IP
-  - `live-endpoint.js` —— 定义候选 IP 段 `192.168.0.100-110`
+  - `index.html` —— 精简块布局单页，三组额度纵向排列，每组 5 小时和周窗口并排
+  - `dashboard-runtime.js` —— 渲染逻辑 + 轻量探测/长请求分离 + 记住成功地址
+  - `live-endpoint.js` —— 首选 `http://MacBook-Pro.local:8000`，再回退 `192.168.0.100-120` 和 `0-20`
   - `data.js` —— 本地回退数据（服务不可达时仍能显示）
   - `manifest.json` —— `{"waf": true, "id":..., "version": 1}`
+- Mac 静态探针：`/quota-probe.js` 只返回 `window.DASH_QUOTA_SERVER = 1`，设备先用约 4 秒探测，再用最多 75 秒请求实时采集，避免死地址触发长时间并发。
 - 跳转页：`/mnt/us/dashboard-redirect.html`
 - 入口包：`/mnt/us/kmc/kpm/packages/q/launch.sh`（store 缓存覆盖方案）
 - 图书馆入口：`/mnt/us/documents/AIQuota.sh`（`#DontUseFBInk` 头 → `kpm launch q --asap`）
@@ -79,16 +80,29 @@ exit 0
 - 从返回 `rateLimitsByLimitId.codex`（或首个 cap）取 `primary`/`secondary` 两窗口：
   `usedPercent`→`usedPct`；`resetsAt`(秒)→`resetAt`；按 `windowDurationMins` 映射名字
   （`300`→5小时、`10080`→周、`1440*N`→N天、`60*N`→N小时，`durationName()`）。
-- **当前账号是 Plus 计划，只返回 `primary`(10080 分钟=周) 且 `secondary=null`**，不返回 5 小时档。
-  周额度满 100% 时报 `rateLimitReachedType="rate_limit_reached"`、`credits.balance=0`。
-- 因此中控台只显示"Codex 周额度 100%"一行、没有 5 小时行——**这是准确的，不是解析丢行**
-  （`primary` 虽默认映射 '5小时'，但 `durationName` 按 10080 判回"周"）。
+- 当前实测账号返回 `primary` 和 `secondary` 两个窗口，分别显示为 Codex 5 小时与周额度。
+- 早期 2026-08-16 的 Plus 账号快照只返回 `primary`（10080 分钟=周）且 `secondary=null`，当时没有 5 小时行属于历史现象，不代表解析逻辑应丢弃该窗口。
+
+## Google / Antigravity 额度如何获取（实测 2026-12-11，Antigravity 1.24）
+- 没有 gemini CLI 也能拿数据：Antigravity 把 OAuth 令牌放在 macOS 钥匙串
+  `service=gemini`、`account=antigravity`，值是 `go-keyring-base64:<base64({token:{access_token,refresh_token,expiry}})>`。
+  用 `/usr/bin/security find-generic-password -s gemini -a antigravity -w` 读取。
+- 令牌过期用 Antigravity 安装包内的 OAuth client 刷新（`oauth2.googleapis.com/token`），
+  client 可用 `ANTIGRAVITY_OAUTH_CLIENT_ID/SECRET` 覆盖。
+- 额度接口：`POST cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary`，
+  **`User-Agent` 必须是 `antigravity/<版本> <平台>`**，否则返回 401/403；body `{}` 即可，不需要 project。
+  返回 `groups[].buckets[]`（`window: weekly|5h`、`remainingFraction`），`usedPct=(1-frac)*100`。
+- 5 小时重置时间取自 `v1internal:retrieveUserQuota` 的 `buckets[].resetTime`；周重置时间接口不返回。
+- 采集器 `app/src/collectors/google.cjs` 的 `mode`：`auto`（默认，先 Antigravity 再 Gemini CLI 文件）/
+  `antigravity` / `gemini-cli`。`auto` 下不会因为一条来源失败就空掉卡片。
+- 当前默认首选 `agy usage --json`，其输出包含 Gemini Models 与 Claude and GPT models 两个组；每组保留 5 小时和周窗口，再回退到钥匙串或 Gemini CLI 采集。
 
 ## 永久坑清单（别再踩）
 - **PW3 浏览器是旧 mesquite/WebKit，渲染不了 `grid`/`flex`/`@media`**。用 `display:grid` 的"好看"页面到 Kindle 上直接空白/碎裂。必须用最朴素的 `block` + `float` + 固定 px 布局。
 - **fbink 全屏纯文字面板 = 走不通的死路**（曾尝试用 `libkh/bin/fbink` 直接写 framebuffer、`wfb` 停 framework）。停 framework 极易白屏只能长按电源 40 秒硬重启。见 `macos/kindle-winterbreak-display` 残留，勿再复活。删掉的"商店/WAF/file://"被当过废弃，实为**正确**——是 fbink 路线被废弃。
 - **GitHub Pages 每 3 分钟推送方案已废弃**：Mac IP/数据是本地 + 局域网，不走 github。不必再为它落盘/推送。
-- **IP 写死必坏**：Mac 的局域网 IP 会变。设备侧要把 `192.168.0.100-110` 依次重试、成功记住（cookie `dash_idx`）复用。
+- **IP 写死必坏**：Mac 的局域网 IP 会变。设备侧优先 `MacBook-Pro.local`，失败后依次尝试 `192.168.0.100-120` 和 `0-20`，并把成功序号写入 `dash_idx`；每轮仍先探测主机名，再优先尝试上次成功地址。
+- **单屏布局**：额度页使用 block/float，不依赖 grid、flex 或滚动。Codex、Gemini、Claude / GPT 三组纵向占满页面，每组的 5 小时与周窗口等宽显示；Google 窗口的 `group` 用于区分 Gemini Models 与 Claude and GPT models。
 - **天气英文**：wttr 返回 `"Partly Cloudy "`（带空格/大小写），精确查表会漏 → 转小写+strip 再查。
 - **每日一句写死**会被认为偷懒；本地用池子按日期轮换。
 - **KPM 平台串没有 `kindlepw3`**，PW3 用 `kindlepw2`。

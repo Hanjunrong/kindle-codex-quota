@@ -1,6 +1,6 @@
 # Kindle AI 额度中控台
 
-把吃灰的 Kindle 变成 AI 额度监控屏。实时显示 Claude、Codex、Kimi、DeepSeek 的用量，外加天气和每日一语。
+把吃灰的 Kindle 变成 AI 额度监控屏。实时显示 Claude、Codex、Kimi、DeepSeek、Google 的用量，外加天气和每日一语。
 
 **不需要同一个 WiFi。** 电脑和 Kindle 可以在不同的网络——数据通过 GitHub Pages 中转，只要两边都能上网就行。这是和 GitHub 上其他类似项目最大的区别：它们大多要求电脑和显示设备在同一个局域网里。
 
@@ -11,7 +11,7 @@
 ## 它能做什么？
 
 - **跨网络实时同步**——电脑在公司、Kindle 在家，额度照样更新
-- 实时监控多个 AI 平台的额度用量（支持 Claude / Codex / Kimi / DeepSeek，可自行增减）
+- 实时监控多个 AI 平台的额度用量（支持 Claude / Codex / Kimi / DeepSeek / Google，可自行增减）
 - 在 Kindle 墨水屏上全屏显示，放桌上一眼就能看到谁快没额度了
 - 自带天气显示、电池电量、每日一语
 - 夜间自动省电（03:00–08:00 停止刷新）
@@ -116,6 +116,7 @@ npm run serve
 | Codex | 本机 Codex CLI | 需要在配置中显式开启 |
 | Kimi | 本机 Kimi Code 登录凭证 | 只读，不会刷新你的令牌 |
 | DeepSeek | 环境变量中的 API Key | 按量计费，显示余额 |
+| Google | 本机 Antigravity 登录态（macOS 钥匙串 `gemini/antigravity`）或 Gemini CLI 凭证（`~/.gemini/oauth_creds.json`） | 显示 Antigravity 的「周 / 5 小时」额度，只读 |
 
 详见 [系统架构](docs/architecture.md)。
 
