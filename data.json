@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:54:54.639+08:00",
+  "updatedAt": "2026-12-14T00:05:56.419+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,23 +7,23 @@
     "tempC": -6,
     "feelsLikeC": -11,
     "humidity": 48,
-    "windKph": 36,
+    "windKph": 35,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-13T23:54:10.981+08:00",
-    "fetchedAt": "2026-12-13T23:54:54.639+08:00",
+    "observedAt": "2026-12-14T00:03:11.657+08:00",
+    "fetchedAt": "2026-12-14T00:05:56.419+08:00",
     "error": null
   },
   "quote": {
-    "text": "玉经琢磨多成器，剑拔沉埋便倚天。",
-    "source": "王定保"
+    "text": "千淘万漉虽辛苦，吹尽狂沙始到金。",
+    "source": "刘禹锡"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-13T23:54:37.280+08:00",
+      "fetchedAt": "2026-12-14T00:05:37.286+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-13T23:54:37.285+08:00",
+      "fetchedAt": "2026-12-14T00:05:37.289+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-13T23:54:37.355+08:00",
+      "fetchedAt": "2026-12-14T00:05:37.317+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-13T23:54:37.356+08:00",
+      "fetchedAt": "2026-12-14T00:05:37.319+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-14T04:54:46.000+08:00"
+          "resetAt": "2026-12-14T05:05:49.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-13T23:54:37.356+08:00",
+      "fetchedAt": "2026-12-14T00:05:37.319+08:00",
       "error": null
     }
   }
