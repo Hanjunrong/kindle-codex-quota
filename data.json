@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-16T11:22:26.501+08:00",
+  "updatedAt": "2026-12-16T11:33:25.692+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
-    "tempC": -4,
+    "tempC": -3,
     "feelsLikeC": -7,
-    "humidity": 35,
-    "windKph": 5,
+    "humidity": 34,
+    "windKph": 6,
     "windDir": "南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-16T11:21:09.206+08:00",
-    "fetchedAt": "2026-12-16T11:22:26.501+08:00",
+    "observedAt": "2026-12-16T11:33:08.954+08:00",
+    "fetchedAt": "2026-12-16T11:33:25.693+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-16T11:22:15.861+08:00",
+      "fetchedAt": "2026-12-16T11:33:15.673+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-16T11:22:15.862+08:00",
+      "fetchedAt": "2026-12-16T11:33:15.674+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-16T11:22:15.866+08:00",
+      "fetchedAt": "2026-12-16T11:33:15.678+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-16T11:22:15.866+08:00",
+      "fetchedAt": "2026-12-16T11:33:15.678+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-16T16:22:22.000+08:00"
+          "resetAt": "2026-12-16T16:33:21.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-16T11:22:15.867+08:00",
+      "fetchedAt": "2026-12-16T11:33:15.678+08:00",
       "error": null
     }
   }
