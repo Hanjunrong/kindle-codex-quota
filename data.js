@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-18T01:12:54.193+08:00",
+  "updatedAt": "2026-12-18T01:24:24.984+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -4,
     "feelsLikeC": -10,
-    "humidity": 42,
-    "windKph": 49,
+    "humidity": 43,
+    "windKph": 47,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-18T01:12:18.924+08:00",
-    "fetchedAt": "2026-12-18T01:12:54.193+08:00",
+    "observedAt": "2026-12-18T01:24:14.078+08:00",
+    "fetchedAt": "2026-12-18T01:24:24.984+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-18T01:12:16.331+08:00",
+      "fetchedAt": "2026-12-18T01:24:16.206+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T06:09:35.000+08:00"
+          "resetAt": "2026-12-18T06:24:24.000+08:00"
         },
         {
           "name": "周",
@@ -42,16 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-18T01:09:17.011+08:00",
-      "error": "Codex app-server 查询超时",
-      "stale": true,
-      "lastAttemptAt": "2026-12-18T01:12:16.332+08:00"
+      "fetchedAt": "2026-12-18T01:24:16.208+08:00",
+      "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-18T01:12:16.336+08:00",
+      "fetchedAt": "2026-12-18T01:24:16.212+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-18T01:12:16.336+08:00",
+      "fetchedAt": "2026-12-18T01:24:16.212+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -95,10 +93,8 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-18T01:09:17.014+08:00",
-      "error": "agy usage 失败：Error: timed out waiting for authentication",
-      "stale": true,
-      "lastAttemptAt": "2026-12-18T01:12:16.336+08:00"
+      "fetchedAt": "2026-12-18T01:24:16.212+08:00",
+      "error": null
     }
   }
 };
