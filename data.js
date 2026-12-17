@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T23:55:24.640+08:00",
+  "updatedAt": "2026-12-18T00:06:25.152+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,23 +7,23 @@ window.DASH_DATA = {
     "tempC": -4,
     "feelsLikeC": -10,
     "humidity": 42,
-    "windKph": 48,
+    "windKph": 49,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-17T23:54:14.909+08:00",
-    "fetchedAt": "2026-12-17T23:55:24.640+08:00",
+    "observedAt": "2026-12-18T00:06:17.363+08:00",
+    "fetchedAt": "2026-12-18T00:06:25.153+08:00",
     "error": null
   },
   "quote": {
-    "text": "博观而约取，厚积而薄发。",
-    "source": "苏轼"
+    "text": "故不积跬步，无以至千里。",
+    "source": "荀子《劝学》"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-17T23:55:16.339+08:00",
+      "fetchedAt": "2026-12-18T00:06:16.275+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-18T04:55:24.000+08:00"
+          "resetAt": "2026-12-18T05:06:24.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T23:55:16.340+08:00",
+      "fetchedAt": "2026-12-18T00:06:16.277+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-17T23:55:16.345+08:00",
+      "fetchedAt": "2026-12-18T00:06:16.280+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T23:55:16.345+08:00",
+      "fetchedAt": "2026-12-18T00:06:16.280+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-17T23:55:16.345+08:00",
+      "fetchedAt": "2026-12-18T00:06:16.281+08:00",
       "error": null
     }
   }
