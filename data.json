@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T08:05:25.158+08:00",
+  "updatedAt": "2026-12-17T08:16:24.839+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2,
-    "feelsLikeC": -8,
-    "humidity": 53,
-    "windKph": 62,
+    "tempC": -1,
+    "feelsLikeC": -7,
+    "humidity": 50,
+    "windKph": 64,
     "windDir": "北西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-17T08:03:11.946+08:00",
-    "fetchedAt": "2026-12-17T08:05:25.158+08:00",
+    "observedAt": "2026-12-17T08:15:11.933+08:00",
+    "fetchedAt": "2026-12-17T08:16:24.839+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-17T08:05:15.884+08:00",
+      "fetchedAt": "2026-12-17T08:16:16.021+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T08:05:15.885+08:00",
+      "fetchedAt": "2026-12-17T08:16:16.022+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-17T08:05:15.889+08:00",
+      "fetchedAt": "2026-12-17T08:16:16.026+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T08:05:15.889+08:00",
+      "fetchedAt": "2026-12-17T08:16:16.026+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T13:05:21.000+08:00"
+          "resetAt": "2026-12-17T13:16:20.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -93,7 +93,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-17T08:05:15.889+08:00",
+      "fetchedAt": "2026-12-17T08:16:16.026+08:00",
       "error": null
     }
   }
