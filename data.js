@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-17T18:12:27.741+08:00",
+  "updatedAt": "2026-12-17T18:23:24.987+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
-    "tempC": -1,
+    "tempC": -2,
     "feelsLikeC": -7,
-    "humidity": 35,
-    "windKph": 53,
+    "humidity": 36,
+    "windKph": 51,
     "windDir": "北西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-17T18:12:12.917+08:00",
-    "fetchedAt": "2026-12-17T18:12:27.741+08:00",
+    "observedAt": "2026-12-17T18:21:12.883+08:00",
+    "fetchedAt": "2026-12-17T18:23:24.987+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:12:16.127+08:00",
+      "fetchedAt": "2026-12-17T18:23:16.091+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,7 +33,7 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 69,
+          "usedPct": 70,
           "resetAt": "2026-12-17T20:35:20.000+08:00"
         },
         {
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-19T12:57:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-17T18:12:16.129+08:00",
+      "fetchedAt": "2026-12-17T18:23:16.092+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-17T18:12:16.133+08:00",
+      "fetchedAt": "2026-12-17T18:23:16.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-17T18:12:16.133+08:00",
+      "fetchedAt": "2026-12-17T18:23:16.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@ window.DASH_DATA = {
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-17T23:12:21.000+08:00"
+          "resetAt": "2026-12-17T23:23:20.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -93,7 +93,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-17T18:12:16.133+08:00",
+      "fetchedAt": "2026-12-17T18:23:16.097+08:00",
       "error": null
     }
   }
