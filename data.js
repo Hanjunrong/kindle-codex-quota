@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-19T20:52:36.394+08:00",
+  "updatedAt": "2026-12-19T21:04:18.577+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -4,
     "feelsLikeC": -8,
-    "humidity": 36,
-    "windKph": 8,
+    "humidity": 37,
+    "windKph": 7,
     "windDir": "西西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-19T20:51:20.388+08:00",
-    "fetchedAt": "2026-12-19T20:52:36.396+08:00",
+    "observedAt": "2026-12-19T21:03:20.503+08:00",
+    "fetchedAt": "2026-12-19T21:04:18.577+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:52:17.719+08:00",
+      "fetchedAt": "2026-12-19T21:03:20.323+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,24 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T01:52:36.000+08:00"
+          "resetAt": "2026-12-20T02:00:40.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-26T20:52:36.000+08:00"
+          "resetAt": "2026-12-26T21:00:40.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:52:17.721+08:00",
-      "error": null
+      "fetchedAt": "2026-12-19T21:00:21.635+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-19T21:03:20.333+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:52:17.774+08:00",
+      "fetchedAt": "2026-12-19T21:03:20.433+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:52:17.775+08:00",
+      "fetchedAt": "2026-12-19T21:03:20.433+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -67,18 +69,6 @@ window.DASH_DATA = {
       "ok": true,
       "label": "Google",
       "windows": [
-        {
-          "group": "Gemini Models",
-          "name": "周",
-          "usedPct": 73,
-          "resetAt": "2026-12-24T15:10:50.000+08:00"
-        },
-        {
-          "group": "Gemini Models",
-          "name": "5小时",
-          "usedPct": 62.1,
-          "resetAt": "2026-12-20T00:44:13.000+08:00"
-        },
         {
           "group": "Claude and GPT models",
           "name": "周",
@@ -89,11 +79,10 @@ window.DASH_DATA = {
           "group": "Claude and GPT models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": null,
-          "detailText": "↻ 5小时刷新"
+          "resetAt": "2026-12-20T02:04:18.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:52:17.775+08:00",
+      "fetchedAt": "2026-12-19T21:03:20.433+08:00",
       "error": null
     }
   }
