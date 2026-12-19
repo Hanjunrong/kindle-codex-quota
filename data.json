@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T20:08:16.926+08:00",
+  "updatedAt": "2026-12-19T20:19:38.194+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -4,
-    "feelsLikeC": -8,
+    "tempC": -3,
+    "feelsLikeC": -7,
     "humidity": 35,
-    "windKph": 13,
-    "windDir": "南西南风",
+    "windKph": 10,
+    "windDir": "西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-19T20:06:24.161+08:00",
-    "fetchedAt": "2026-12-19T20:08:16.926+08:00",
+    "observedAt": "2026-12-19T20:18:20.306+08:00",
+    "fetchedAt": "2026-12-19T20:19:38.194+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:07:19.029+08:00",
+      "fetchedAt": "2026-12-19T20:19:18.107+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,24 +34,24 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T01:06:41.000+08:00"
+          "resetAt": "2026-12-20T01:15:39.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-26T20:06:41.000+08:00"
+          "resetAt": "2026-12-26T20:15:39.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-19T20:06:25.050+08:00",
+      "fetchedAt": "2026-12-19T20:15:21.600+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-19T20:07:19.035+08:00"
+      "lastAttemptAt": "2026-12-19T20:19:18.115+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-19T20:07:19.084+08:00",
+      "fetchedAt": "2026-12-19T20:19:18.190+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-19T20:07:19.084+08:00",
+      "fetchedAt": "2026-12-19T20:19:18.190+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -69,6 +69,18 @@
       "ok": true,
       "label": "Google",
       "windows": [
+        {
+          "group": "Gemini Models",
+          "name": "周",
+          "usedPct": 67.4,
+          "resetAt": "2026-12-24T15:10:50.000+08:00"
+        },
+        {
+          "group": "Gemini Models",
+          "name": "5小时",
+          "usedPct": 41.3,
+          "resetAt": "2026-12-20T00:44:13.000+08:00"
+        },
         {
           "group": "Claude and GPT models",
           "name": "周",
@@ -79,10 +91,11 @@
           "group": "Claude and GPT models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-20T01:08:16.000+08:00"
+          "resetAt": null,
+          "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-19T20:07:19.084+08:00",
+      "fetchedAt": "2026-12-19T20:19:18.190+08:00",
       "error": null
     }
   }
