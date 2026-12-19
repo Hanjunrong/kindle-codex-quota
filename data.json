@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-20T00:55:35.175+08:00",
+  "updatedAt": "2026-12-20T01:06:38.258+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -7,
     "feelsLikeC": -10,
-    "humidity": 49,
+    "humidity": 50,
     "windKph": 3,
     "windDir": "西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-20T00:54:06.677+08:00",
-    "fetchedAt": "2026-12-20T00:55:35.175+08:00",
+    "observedAt": "2026-12-20T01:06:06.729+08:00",
+    "fetchedAt": "2026-12-20T01:06:38.258+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-20T00:55:18.283+08:00",
+      "fetchedAt": "2026-12-20T01:06:18.214+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,16 @@
           "resetAt": "2026-12-26T21:21:44.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T00:55:18.287+08:00",
-      "error": null
+      "fetchedAt": "2026-12-20T01:03:08.178+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-20T01:06:18.217+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-20T00:55:18.365+08:00",
+      "fetchedAt": "2026-12-20T01:06:18.258+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T00:55:18.365+08:00",
+      "fetchedAt": "2026-12-20T01:06:18.258+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +95,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-20T00:55:18.365+08:00",
+      "fetchedAt": "2026-12-20T01:06:18.262+08:00",
       "error": null
     }
   }
