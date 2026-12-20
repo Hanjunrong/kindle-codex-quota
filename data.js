@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-20T23:52:46.271+08:00",
+  "updatedAt": "2026-12-21T00:03:35.075+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,23 +7,23 @@ window.DASH_DATA = {
     "tempC": -6,
     "feelsLikeC": -9,
     "humidity": 56,
-    "windKph": 1,
-    "windDir": "北西北风",
+    "windKph": 3,
+    "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-20T23:51:10.209+08:00",
-    "fetchedAt": "2026-12-20T23:52:46.271+08:00",
+    "observedAt": "2026-12-21T00:03:10.015+08:00",
+    "fetchedAt": "2026-12-21T00:03:35.075+08:00",
     "error": null
   },
   "quote": {
-    "text": "精诚所至，金石为开。",
-    "source": "《后汉书》"
+    "text": "天下大事，必作于细。",
+    "source": "《道德经》"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-20T23:52:27.657+08:00",
+      "fetchedAt": "2026-12-21T00:03:26.808+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,22 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-21T04:52:45.000+08:00"
+          "resetAt": "2026-12-21T05:03:34.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2026-12-27T23:52:45.000+08:00"
+          "resetAt": "2026-12-28T00:03:35.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-20T23:52:27.661+08:00",
+      "fetchedAt": "2026-12-21T00:03:26.809+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-20T23:52:27.747+08:00",
+      "fetchedAt": "2026-12-21T00:03:26.815+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-20T23:52:27.747+08:00",
+      "fetchedAt": "2026-12-21T00:03:26.815+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-20T23:52:27.748+08:00",
+      "fetchedAt": "2026-12-21T00:03:26.815+08:00",
       "error": null
     }
   }
