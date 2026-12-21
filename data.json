@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-21T23:56:33.919+08:00",
+  "updatedAt": "2026-12-22T00:07:33.398+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
     "iconKey": "cloudy",
     "tempC": -5,
     "feelsLikeC": -9,
-    "humidity": 54,
-    "windKph": 14,
-    "windDir": "北西北风",
+    "humidity": 55,
+    "windKph": 17,
+    "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-21T23:54:07.465+08:00",
-    "fetchedAt": "2026-12-21T23:56:33.919+08:00",
+    "observedAt": "2026-12-22T00:06:07.806+08:00",
+    "fetchedAt": "2026-12-22T00:07:33.399+08:00",
     "error": null
   },
   "quote": {
-    "text": "天下大事，必作于细。",
-    "source": "《道德经》"
+    "text": "靡不有初，鲜克有终。",
+    "source": "《诗经》"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-21T23:56:19.956+08:00",
+      "fetchedAt": "2026-12-22T00:07:20.270+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-22T04:56:33.000+08:00"
+          "resetAt": "2026-12-22T05:07:33.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-21T23:56:19.960+08:00",
+      "fetchedAt": "2026-12-22T00:07:20.273+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-21T23:56:19.983+08:00",
+      "fetchedAt": "2026-12-22T00:07:20.291+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-21T23:56:19.983+08:00",
+      "fetchedAt": "2026-12-22T00:07:20.291+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-21T23:56:19.983+08:00",
+      "fetchedAt": "2026-12-22T00:07:20.291+08:00",
       "error": null
     }
   }
