@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:58:09.237+08:00",
+  "updatedAt": "2026-12-24T00:09:09.102+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
@@ -10,20 +10,20 @@
     "windKph": 31,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-23T23:57:15.057+08:00",
-    "fetchedAt": "2026-12-23T23:58:09.238+08:00",
+    "observedAt": "2026-12-24T00:06:15.819+08:00",
+    "fetchedAt": "2026-12-24T00:09:09.102+08:00",
     "error": null
   },
   "quote": {
-    "text": "志不求易者成，事不避难者进。",
-    "source": "《后汉书》"
+    "text": "人的潜能，是被压力逼出来的。",
+    "source": "佚名"
   },
   "sources": {
     "claude": {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-23T23:58:01.023+08:00",
+      "fetchedAt": "2026-12-24T00:09:00.986+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 33,
-          "resetAt": "2026-12-24T02:20:02.000+08:00"
+          "resetAt": "2026-12-24T02:20:01.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T23:58:01.024+08:00",
+      "fetchedAt": "2026-12-24T00:09:00.987+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-23T23:58:01.027+08:00",
+      "fetchedAt": "2026-12-24T00:09:00.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T23:58:01.027+08:00",
+      "fetchedAt": "2026-12-24T00:09:00.990+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -95,7 +95,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-23T23:58:01.027+08:00",
+      "fetchedAt": "2026-12-24T00:09:00.990+08:00",
       "error": null
     }
   }
