@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T10:57:12.401+08:00",
+  "updatedAt": "2026-12-23T11:08:10.221+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0,
-    "feelsLikeC": -5,
-    "humidity": 32,
-    "windKph": 40,
+    "tempC": 1,
+    "feelsLikeC": -4,
+    "humidity": 30,
+    "windKph": 39,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-23T10:54:17.498+08:00",
-    "fetchedAt": "2026-12-23T10:57:12.401+08:00",
+    "observedAt": "2026-12-23T11:06:14.202+08:00",
+    "fetchedAt": "2026-12-23T11:08:10.222+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-23T10:57:00.720+08:00",
+      "fetchedAt": "2026-12-23T11:08:00.697+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,7 +33,7 @@
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 38,
+          "usedPct": 39,
           "resetAt": "2026-12-23T14:24:49.000+08:00"
         },
         {
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-23T10:57:00.721+08:00",
+      "fetchedAt": "2026-12-23T11:08:00.698+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-23T10:57:00.724+08:00",
+      "fetchedAt": "2026-12-23T11:08:00.701+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-23T10:57:00.724+08:00",
+      "fetchedAt": "2026-12-23T11:08:00.701+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-23T15:57:06.000+08:00"
+          "resetAt": "2026-12-23T16:08:05.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -93,7 +93,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-23T10:57:00.724+08:00",
+      "fetchedAt": "2026-12-23T11:08:00.701+08:00",
       "error": null
     }
   }
