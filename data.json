@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-24T23:59:11.535+08:00",
+  "updatedAt": "2026-12-25T00:10:10.734+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
     "tempC": -3,
     "feelsLikeC": -7,
-    "humidity": 64,
-    "windKph": 17,
+    "humidity": 62,
+    "windKph": 19,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-24T23:57:18.619+08:00",
-    "fetchedAt": "2026-12-24T23:59:11.535+08:00",
+    "observedAt": "2026-12-25T00:09:18.298+08:00",
+    "fetchedAt": "2026-12-25T00:10:10.734+08:00",
     "error": null
   },
   "quote": {
-    "text": "人的潜能，是被压力逼出来的。",
+    "text": "每一次攀登，都在为俯瞰做准备。",
     "source": "佚名"
   },
   "sources": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-24T23:59:01.206+08:00",
+      "fetchedAt": "2026-12-25T00:10:01.462+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T23:59:01.207+08:00",
+      "fetchedAt": "2026-12-25T00:10:01.464+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-24T23:59:01.210+08:00",
+      "fetchedAt": "2026-12-25T00:10:01.467+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T23:59:01.210+08:00",
+      "fetchedAt": "2026-12-25T00:10:01.467+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,13 +70,13 @@
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 1.6,
+          "usedPct": 7.1,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
           "group": "Gemini Models",
           "name": "5小时",
-          "usedPct": 6.3,
+          "usedPct": 28.1,
           "resetAt": "2026-12-25T04:58:11.000+08:00"
         },
         {
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-24T23:59:01.210+08:00",
+      "fetchedAt": "2026-12-25T00:10:01.467+08:00",
       "error": null
     }
   }
