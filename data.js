@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T16:39:11.410+08:00",
+  "updatedAt": "2026-12-24T16:50:14.634+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
     "tempC": 0,
     "feelsLikeC": -4,
-    "humidity": 56,
-    "windKph": 14,
+    "humidity": 58,
+    "windKph": 17,
     "windDir": "南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-24T16:36:17.411+08:00",
-    "fetchedAt": "2026-12-24T16:39:11.410+08:00",
+    "observedAt": "2026-12-24T16:48:17.132+08:00",
+    "fetchedAt": "2026-12-24T16:50:14.634+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-24T16:39:01.320+08:00",
+      "fetchedAt": "2026-12-24T16:50:01.325+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T16:39:01.321+08:00",
+      "fetchedAt": "2026-12-24T16:50:01.326+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-24T16:39:01.325+08:00",
+      "fetchedAt": "2026-12-24T16:50:01.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T16:39:01.325+08:00",
+      "fetchedAt": "2026-12-24T16:50:01.329+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@ window.DASH_DATA = {
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T21:39:08.000+08:00"
+          "resetAt": "2026-12-24T21:50:10.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-24T16:39:01.325+08:00",
+      "fetchedAt": "2026-12-24T16:50:01.330+08:00",
       "error": null
     }
   }
