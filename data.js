@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-24T11:31:08.179+08:00",
+  "updatedAt": "2026-12-24T11:42:09.506+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 5,
     "windDir": "东东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-24T11:30:16.382+08:00",
-    "fetchedAt": "2026-12-24T11:31:08.180+08:00",
+    "observedAt": "2026-12-24T11:39:21.078+08:00",
+    "fetchedAt": "2026-12-24T11:42:09.506+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-24T11:31:01.064+08:00",
+      "fetchedAt": "2026-12-24T11:42:00.989+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 90,
+          "usedPct": 95,
           "resetAt": "2026-12-24T14:33:15.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 76,
+          "usedPct": 77,
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T11:31:01.066+08:00",
+      "fetchedAt": "2026-12-24T11:42:00.990+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-24T11:31:01.070+08:00",
+      "fetchedAt": "2026-12-24T11:42:00.994+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T11:31:01.070+08:00",
+      "fetchedAt": "2026-12-24T11:42:00.994+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -95,7 +95,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-24T11:31:01.070+08:00",
+      "fetchedAt": "2026-12-24T11:42:00.994+08:00",
       "error": null
     }
   }
