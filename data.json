@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-24T07:51:08.210+08:00",
+  "updatedAt": "2026-12-24T08:02:08.769+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
-    "tempC": -3,
-    "feelsLikeC": -7,
-    "humidity": 36,
-    "windKph": 22,
-    "windDir": "北东北风",
+    "tempC": -4,
+    "feelsLikeC": -9,
+    "humidity": 44,
+    "windKph": 19,
+    "windDir": "东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-24T02:57:15.087+08:00",
-    "fetchedAt": "2026-12-24T07:51:08.210+08:00",
+    "observedAt": "2026-12-24T08:00:17.023+08:00",
+    "fetchedAt": "2026-12-24T08:02:08.769+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-24T07:51:01.148+08:00",
+      "fetchedAt": "2026-12-24T08:02:01.200+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-24T12:51:08.000+08:00"
+          "resetAt": "2026-12-24T13:02:08.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2026-12-28T15:46:36.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-24T07:51:01.149+08:00",
+      "fetchedAt": "2026-12-24T08:02:01.201+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-24T07:51:01.153+08:00",
+      "fetchedAt": "2026-12-24T08:02:01.205+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-24T07:51:01.153+08:00",
+      "fetchedAt": "2026-12-24T08:02:01.205+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -95,7 +95,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-24T07:51:01.153+08:00",
+      "fetchedAt": "2026-12-24T08:02:01.205+08:00",
       "error": null
     }
   }
