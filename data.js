@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T20:31:09.554+08:00",
+  "updatedAt": "2026-12-25T20:42:14.261+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 35,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-25T20:30:21.153+08:00",
-    "fetchedAt": "2026-12-25T20:31:09.554+08:00",
+    "observedAt": "2026-12-25T20:39:21.365+08:00",
+    "fetchedAt": "2026-12-25T20:42:14.261+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-25T20:31:01.458+08:00",
+      "fetchedAt": "2026-12-25T20:42:01.569+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T01:31:09.000+08:00"
+          "resetAt": "2026-12-26T01:42:14.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-01T11:56:19.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T20:31:01.459+08:00",
+      "fetchedAt": "2026-12-25T20:42:01.571+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-25T20:31:01.463+08:00",
+      "fetchedAt": "2026-12-25T20:42:01.575+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T20:31:01.463+08:00",
+      "fetchedAt": "2026-12-25T20:42:01.575+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 8.7,
+          "usedPct": 7.8,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
@@ -94,7 +94,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-25T20:31:01.463+08:00",
+      "fetchedAt": "2026-12-25T20:42:01.575+08:00",
       "error": null
     }
   }
