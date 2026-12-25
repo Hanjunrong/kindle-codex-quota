@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-25T20:53:11.407+08:00",
+  "updatedAt": "2026-12-25T21:04:08.857+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@ window.DASH_DATA = {
     "tempC": -9,
     "feelsLikeC": -14,
     "humidity": 28,
-    "windKph": 33,
+    "windKph": 32,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-25T20:51:21.228+08:00",
-    "fetchedAt": "2026-12-25T20:53:11.407+08:00",
+    "observedAt": "2026-12-25T21:03:21.220+08:00",
+    "fetchedAt": "2026-12-25T21:04:08.858+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-25T20:53:01.681+08:00",
+      "fetchedAt": "2026-12-25T21:04:01.419+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T01:53:10.000+08:00"
+          "resetAt": "2026-12-26T02:04:08.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-01T11:56:19.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-25T20:53:01.682+08:00",
+      "fetchedAt": "2026-12-25T21:04:01.421+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-25T20:53:01.687+08:00",
+      "fetchedAt": "2026-12-25T21:04:01.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-25T20:53:01.687+08:00",
+      "fetchedAt": "2026-12-25T21:04:01.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +94,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-25T20:53:01.687+08:00",
+      "fetchedAt": "2026-12-25T21:04:01.424+08:00",
       "error": null
     }
   }
