@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-26T16:41:12.585+08:00",
+  "updatedAt": "2026-12-26T16:52:10.212+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": -4,
-    "feelsLikeC": -8,
-    "humidity": 21,
-    "windKph": 18,
+    "feelsLikeC": -9,
+    "humidity": 22,
+    "windKph": 14,
     "windDir": "西西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-26T16:39:24.340+08:00",
-    "fetchedAt": "2026-12-26T16:41:12.585+08:00",
+    "observedAt": "2026-12-26T16:51:24.199+08:00",
+    "fetchedAt": "2026-12-26T16:52:10.212+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-26T16:41:01.842+08:00",
+      "fetchedAt": "2026-12-26T16:52:01.796+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-02T12:29:49.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-26T16:41:01.843+08:00",
+      "fetchedAt": "2026-12-26T16:52:01.798+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-26T16:41:01.847+08:00",
+      "fetchedAt": "2026-12-26T16:52:01.801+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-26T16:41:01.847+08:00",
+      "fetchedAt": "2026-12-26T16:52:01.801+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-26T21:41:07.000+08:00"
+          "resetAt": "2026-12-26T21:52:06.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-26T16:41:01.847+08:00",
+      "fetchedAt": "2026-12-26T16:52:01.801+08:00",
       "error": null
     }
   }
