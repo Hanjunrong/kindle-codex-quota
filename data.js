@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-27T00:45:11.679+08:00",
+  "updatedAt": "2026-12-27T00:56:13.320+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 21,
     "windDir": "西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-27T00:42:25.600+08:00",
-    "fetchedAt": "2026-12-27T00:45:11.679+08:00",
+    "observedAt": "2026-12-27T00:54:25.513+08:00",
+    "fetchedAt": "2026-12-27T00:56:13.320+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-27T00:45:01.878+08:00",
+      "fetchedAt": "2026-12-27T00:56:01.989+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-02T12:29:49.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T00:45:01.879+08:00",
+      "fetchedAt": "2026-12-27T00:56:01.990+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-27T00:45:01.882+08:00",
+      "fetchedAt": "2026-12-27T00:56:01.994+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T00:45:01.882+08:00",
+      "fetchedAt": "2026-12-27T00:56:01.994+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@ window.DASH_DATA = {
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T05:45:07.000+08:00"
+          "resetAt": "2026-12-27T05:56:06.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-27T00:45:01.882+08:00",
+      "fetchedAt": "2026-12-27T00:56:01.994+08:00",
       "error": null
     }
   }
