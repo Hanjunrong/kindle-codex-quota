@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:46:08.116+08:00",
+  "updatedAt": "2026-12-27T02:57:08.304+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@
     "windKph": 12,
     "windDir": "西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-27T02:45:25.541+08:00",
-    "fetchedAt": "2026-12-27T02:46:08.116+08:00",
+    "observedAt": "2026-12-27T02:54:25.541+08:00",
+    "fetchedAt": "2026-12-27T02:57:08.304+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-27T02:46:01.944+08:00",
+      "fetchedAt": "2026-12-27T02:57:01.854+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -39,17 +39,17 @@
         {
           "name": "周",
           "usedPct": 47,
-          "resetAt": "2027-01-02T12:29:48.000+08:00"
+          "resetAt": "2027-01-02T12:29:49.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T02:46:01.945+08:00",
+      "fetchedAt": "2026-12-27T02:57:01.855+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-27T02:46:01.949+08:00",
+      "fetchedAt": "2026-12-27T02:57:01.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T02:46:01.949+08:00",
+      "fetchedAt": "2026-12-27T02:57:01.859+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T07:46:06.000+08:00"
+          "resetAt": "2026-12-27T07:57:06.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-27T02:46:01.949+08:00",
+      "fetchedAt": "2026-12-27T02:57:01.859+08:00",
       "error": null
     }
   }
