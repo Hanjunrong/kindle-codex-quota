@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-27T23:51:16.491+08:00",
+  "updatedAt": "2026-12-28T00:02:22.716+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -4,
-    "feelsLikeC": -9,
+    "tempC": -3,
+    "feelsLikeC": -8,
     "humidity": 33,
-    "windKph": 34,
+    "windKph": 35,
     "windDir": "北西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-27T23:48:28.759+08:00",
-    "fetchedAt": "2026-12-27T23:51:16.491+08:00",
+    "observedAt": "2026-12-28T00:00:36.294+08:00",
+    "fetchedAt": "2026-12-28T00:02:22.717+08:00",
     "error": null
   },
   "quote": {
-    "text": "慢即是快：把一件事做深，胜过做十件事。",
+    "text": "专注当下，答案往往藏在过程里。",
     "source": "佚名"
   },
   "sources": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-27T23:51:05.586+08:00",
+      "fetchedAt": "2026-12-28T00:02:05.612+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-03T09:58:55.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T23:51:05.586+08:00",
+      "fetchedAt": "2026-12-28T00:02:05.613+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-27T23:51:05.590+08:00",
+      "fetchedAt": "2026-12-28T00:02:05.616+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T23:51:05.590+08:00",
+      "fetchedAt": "2026-12-28T00:02:05.616+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T04:51:11.000+08:00"
+          "resetAt": "2026-12-28T05:02:15.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-27T23:51:05.590+08:00",
+      "fetchedAt": "2026-12-28T00:02:05.616+08:00",
       "error": null
     }
   }
