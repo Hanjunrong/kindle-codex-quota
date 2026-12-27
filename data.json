@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T15:36:09.911+08:00",
+  "updatedAt": "2026-12-27T15:47:14.372+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 0,
-    "feelsLikeC": -4,
+    "feelsLikeC": -5,
     "humidity": 22,
     "windKph": 19,
     "windDir": "西西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-27T15:33:27.553+08:00",
-    "fetchedAt": "2026-12-27T15:36:09.911+08:00",
+    "observedAt": "2026-12-27T15:45:30.518+08:00",
+    "fetchedAt": "2026-12-27T15:47:14.373+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-27T15:36:02.020+08:00",
+      "fetchedAt": "2026-12-27T15:47:01.964+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-03T09:58:55.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T15:36:02.021+08:00",
+      "fetchedAt": "2026-12-27T15:47:01.965+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-27T15:36:02.025+08:00",
+      "fetchedAt": "2026-12-27T15:47:01.968+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T15:36:02.025+08:00",
+      "fetchedAt": "2026-12-27T15:47:01.968+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T20:36:07.000+08:00"
+          "resetAt": "2026-12-27T20:47:10.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-27T15:36:02.025+08:00",
+      "fetchedAt": "2026-12-27T15:47:01.969+08:00",
       "error": null
     }
   }
