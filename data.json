@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T10:28:09.931+08:00",
+  "updatedAt": "2026-12-27T10:39:14.706+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -7,
-    "feelsLikeC": -11,
-    "humidity": 38,
-    "windKph": 13,
+    "tempC": -6,
+    "feelsLikeC": -10,
+    "humidity": 36,
+    "windKph": 14,
     "windDir": "西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-27T10:27:26.652+08:00",
-    "fetchedAt": "2026-12-27T10:28:09.931+08:00",
+    "observedAt": "2026-12-27T10:36:26.725+08:00",
+    "fetchedAt": "2026-12-27T10:39:14.707+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-27T10:28:01.837+08:00",
+      "fetchedAt": "2026-12-27T10:39:02.842+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-03T09:58:55.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-27T10:28:01.839+08:00",
+      "fetchedAt": "2026-12-27T10:39:02.846+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-27T10:28:01.842+08:00",
+      "fetchedAt": "2026-12-27T10:39:02.860+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-27T10:28:01.842+08:00",
+      "fetchedAt": "2026-12-27T10:39:02.860+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-27T15:28:07.000+08:00"
+          "resetAt": "2026-12-27T15:39:11.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-27T10:28:01.843+08:00",
+      "fetchedAt": "2026-12-27T10:39:02.860+08:00",
       "error": null
     }
   }
