@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:16:49.510+08:00",
+  "updatedAt": "2026-12-29T00:27:47.783+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@
     "windKph": 15,
     "windDir": "西北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-29T00:15:07.565+08:00",
-    "fetchedAt": "2026-12-29T00:16:49.511+08:00",
+    "observedAt": "2026-12-29T00:27:07.477+08:00",
+    "fetchedAt": "2026-12-29T00:27:47.783+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-29T00:16:31.451+08:00",
+      "fetchedAt": "2026-12-29T00:27:31.525+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T05:16:49.000+08:00"
+          "resetAt": "2026-12-29T05:27:47.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-04T10:01:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T00:16:31.452+08:00",
+      "fetchedAt": "2026-12-29T00:27:31.526+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-29T00:16:31.456+08:00",
+      "fetchedAt": "2026-12-29T00:27:31.530+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T00:16:31.456+08:00",
+      "fetchedAt": "2026-12-29T00:27:31.530+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,13 +70,13 @@
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 34.1,
+          "usedPct": 34.7,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
           "group": "Gemini Models",
           "name": "5小时",
-          "usedPct": 36,
+          "usedPct": 35.9,
           "resetAt": "2026-12-29T04:41:02.000+08:00"
         },
         {
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-29T00:16:31.456+08:00",
+      "fetchedAt": "2026-12-29T00:27:31.530+08:00",
       "error": null
     }
   }
