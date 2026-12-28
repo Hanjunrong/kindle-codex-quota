@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T10:40:15.185+08:00",
+  "updatedAt": "2026-12-28T10:51:15.320+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": -2,
+    "tempC": -1,
     "feelsLikeC": -7,
-    "humidity": 34,
-    "windKph": 51,
+    "humidity": 32,
+    "windKph": 50,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-28T10:39:30.368+08:00",
-    "fetchedAt": "2026-12-28T10:40:15.185+08:00",
+    "observedAt": "2026-12-28T10:48:30.033+08:00",
+    "fetchedAt": "2026-12-28T10:51:15.321+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-28T10:40:05.502+08:00",
+      "fetchedAt": "2026-12-28T10:51:05.553+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-04T10:01:30.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-28T10:40:05.504+08:00",
+      "fetchedAt": "2026-12-28T10:51:05.554+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-28T10:40:05.507+08:00",
+      "fetchedAt": "2026-12-28T10:51:05.558+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-28T10:40:05.507+08:00",
+      "fetchedAt": "2026-12-28T10:51:05.558+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-28T15:40:11.000+08:00"
+          "resetAt": "2026-12-28T15:51:10.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -94,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-28T10:40:05.507+08:00",
+      "fetchedAt": "2026-12-28T10:51:05.558+08:00",
       "error": null
     }
   }
