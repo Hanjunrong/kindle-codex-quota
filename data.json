@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:44:50.266+08:00",
+  "updatedAt": "2026-12-29T17:55:51.689+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -7,11 +7,11 @@
     "tempC": 0,
     "feelsLikeC": -4,
     "humidity": 32,
-    "windKph": 21,
+    "windKph": 22,
     "windDir": "南西南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-29T17:42:10.478+08:00",
-    "fetchedAt": "2026-12-29T17:44:50.266+08:00",
+    "observedAt": "2026-12-29T17:54:10.464+08:00",
+    "fetchedAt": "2026-12-29T17:55:51.689+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-29T17:44:31.806+08:00",
+      "fetchedAt": "2026-12-29T17:55:31.680+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 100,
-          "resetAt": "2026-12-29T19:43:28.000+08:00"
+          "resetAt": "2026-12-29T19:43:29.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,16 @@
           "resetAt": "2027-01-05T09:29:54.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T17:44:31.807+08:00",
-      "error": null
+      "fetchedAt": "2026-12-29T17:54:10.768+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-29T17:55:31.681+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-29T17:44:31.811+08:00",
+      "fetchedAt": "2026-12-29T17:55:31.685+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T17:44:31.811+08:00",
+      "fetchedAt": "2026-12-29T17:55:31.685+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +96,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-29T17:44:31.811+08:00",
+      "fetchedAt": "2026-12-29T17:55:31.685+08:00",
       "error": null
     }
   }
