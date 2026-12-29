@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T11:05:51.612+08:00",
+  "updatedAt": "2026-12-29T11:16:45.250+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 0,
-    "feelsLikeC": -5,
+    "feelsLikeC": -4,
     "humidity": 28,
-    "windKph": 17,
+    "windKph": 15,
     "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-29T11:03:09.051+08:00",
-    "fetchedAt": "2026-12-29T11:05:51.614+08:00",
+    "observedAt": "2026-12-29T11:15:08.931+08:00",
+    "fetchedAt": "2026-12-29T11:16:45.250+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-29T11:05:31.606+08:00",
+      "fetchedAt": "2026-12-29T11:16:31.505+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,24 +34,22 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T14:29:55.000+08:00"
+          "resetAt": "2026-12-29T14:29:54.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-05T09:29:55.000+08:00"
+          "resetAt": "2027-01-05T09:29:54.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T11:03:09.276+08:00",
-      "error": "Codex app-server 查询超时",
-      "stale": true,
-      "lastAttemptAt": "2026-12-29T11:05:31.607+08:00"
+      "fetchedAt": "2026-12-29T11:16:31.506+08:00",
+      "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-29T11:05:31.610+08:00",
+      "fetchedAt": "2026-12-29T11:16:31.509+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T11:05:31.610+08:00",
+      "fetchedAt": "2026-12-29T11:16:31.509+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -96,7 +94,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-29T11:05:31.611+08:00",
+      "fetchedAt": "2026-12-29T11:16:31.509+08:00",
       "error": null
     }
   }
