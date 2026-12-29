@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T14:34:46.475+08:00",
+  "updatedAt": "2026-12-29T14:45:52.538+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 4,
+    "tempC": 3,
     "feelsLikeC": -1,
-    "humidity": 22,
-    "windKph": 19,
+    "humidity": 24,
+    "windKph": 18,
     "windDir": "南东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-29T14:30:21.276+08:00",
-    "fetchedAt": "2026-12-29T14:34:46.475+08:00",
+    "observedAt": "2026-12-29T14:45:18.036+08:00",
+    "fetchedAt": "2026-12-29T14:45:52.538+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-29T14:34:31.699+08:00",
+      "fetchedAt": "2026-12-29T14:45:31.735+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-29T19:34:46.000+08:00"
+          "resetAt": "2026-12-29T19:39:24.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,16 @@
           "resetAt": "2027-01-05T09:29:54.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-29T14:34:31.701+08:00",
-      "error": null
+      "fetchedAt": "2026-12-29T14:39:10.074+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-29T14:45:31.736+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-29T14:34:31.704+08:00",
+      "fetchedAt": "2026-12-29T14:45:31.740+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-29T14:34:31.704+08:00",
+      "fetchedAt": "2026-12-29T14:45:31.740+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,7 +72,7 @@
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 14.2,
+          "usedPct": 14.7,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
@@ -94,7 +96,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-29T14:34:31.704+08:00",
+      "fetchedAt": "2026-12-29T14:45:31.740+08:00",
       "error": null
     }
   }
