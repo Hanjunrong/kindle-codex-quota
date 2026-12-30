@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T15:14:48.177+08:00",
+  "updatedAt": "2026-12-30T15:26:03.242+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
     "tempC": 2,
     "feelsLikeC": -2,
-    "humidity": 36,
-    "windKph": 9,
+    "humidity": 37,
+    "windKph": 8,
     "windDir": "东风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T15:12:14.081+08:00",
-    "fetchedAt": "2026-12-30T15:14:48.177+08:00",
+    "observedAt": "2026-12-30T15:24:13.205+08:00",
+    "fetchedAt": "2026-12-30T15:26:03.242+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T15:14:32.097+08:00",
+      "fetchedAt": "2026-12-30T15:25:32.067+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T20:14:48.000+08:00"
+          "resetAt": "2026-12-30T20:15:35.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,16 @@
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:14:32.098+08:00",
-      "error": null
+      "fetchedAt": "2026-12-30T15:15:17.552+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-30T15:25:32.068+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
+      "fetchedAt": "2026-12-30T15:25:32.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
+      "fetchedAt": "2026-12-30T15:25:32.072+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -92,7 +94,7 @@
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
+      "fetchedAt": "2026-12-30T15:25:32.072+08:00",
       "error": null
     }
   }
