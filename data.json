@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T12:29:50.427+08:00",
+  "updatedAt": "2026-12-30T12:40:45.654+08:00",
   "weather": {
     "ok": true,
-    "description": "多云",
-    "iconKey": "cloudy",
-    "tempC": -1,
-    "feelsLikeC": -5,
-    "humidity": 38,
-    "windKph": 14,
-    "windDir": "北风",
+    "description": "晴",
+    "iconKey": "clear",
+    "tempC": 0,
+    "feelsLikeC": -4,
+    "humidity": 37,
+    "windKph": 12,
+    "windDir": "北东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T12:27:13.093+08:00",
-    "fetchedAt": "2026-12-30T12:29:50.428+08:00",
+    "observedAt": "2026-12-30T12:39:12.786+08:00",
+    "fetchedAt": "2026-12-30T12:40:45.654+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T12:29:31.988+08:00",
+      "fetchedAt": "2026-12-30T12:40:32.071+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:29:31.990+08:00",
+      "fetchedAt": "2026-12-30T12:40:32.072+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T12:29:31.998+08:00",
+      "fetchedAt": "2026-12-30T12:40:32.078+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T12:29:31.998+08:00",
+      "fetchedAt": "2026-12-30T12:40:32.078+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,13 +70,13 @@
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 25.2,
+          "usedPct": 31.8,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
           "group": "Gemini Models",
           "name": "5小时",
-          "usedPct": 32.1,
+          "usedPct": 58.1,
           "resetAt": "2026-12-30T16:24:54.000+08:00"
         },
         {
@@ -92,7 +92,7 @@
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T12:29:31.998+08:00",
+      "fetchedAt": "2026-12-30T12:40:32.078+08:00",
       "error": null
     }
   }
