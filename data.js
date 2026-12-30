@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T13:57:45.133+08:00",
+  "updatedAt": "2026-12-30T14:08:52.034+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 1,
+    "tempC": 2,
     "feelsLikeC": -2,
     "humidity": 33,
     "windKph": 8,
     "windDir": "东东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T13:57:12.988+08:00",
-    "fetchedAt": "2026-12-30T13:57:45.133+08:00",
+    "observedAt": "2026-12-30T14:06:12.849+08:00",
+    "fetchedAt": "2026-12-30T14:08:52.035+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T13:57:31.941+08:00",
+      "fetchedAt": "2026-12-30T14:08:32.027+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,16 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:57:31.942+08:00",
-      "error": null
+      "fetchedAt": "2026-12-30T14:06:13.520+08:00",
+      "error": "Codex app-server 查询超时",
+      "stale": true,
+      "lastAttemptAt": "2026-12-30T14:08:32.028+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T13:57:31.946+08:00",
+      "fetchedAt": "2026-12-30T14:08:32.032+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +61,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T13:57:31.946+08:00",
+      "fetchedAt": "2026-12-30T14:08:32.032+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -92,7 +94,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:57:31.946+08:00",
+      "fetchedAt": "2026-12-30T14:08:32.032+08:00",
       "error": null
     }
   }
