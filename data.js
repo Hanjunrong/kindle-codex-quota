@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T15:03:58.039+08:00",
+  "updatedAt": "2026-12-30T15:14:48.177+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 9,
     "windDir": "东风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T15:03:16.119+08:00",
-    "fetchedAt": "2026-12-30T15:03:58.039+08:00",
+    "observedAt": "2026-12-30T15:12:14.081+08:00",
+    "fetchedAt": "2026-12-30T15:14:48.177+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T15:03:32.090+08:00",
+      "fetchedAt": "2026-12-30T15:14:32.097+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,8 +33,8 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 100,
-          "resetAt": "2026-12-30T15:04:13.000+08:00"
+          "usedPct": 0,
+          "resetAt": "2026-12-30T20:14:48.000+08:00"
         },
         {
           "name": "周",
@@ -42,16 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T14:57:13.668+08:00",
-      "error": "Codex app-server 查询超时",
-      "stale": true,
-      "lastAttemptAt": "2026-12-30T15:03:32.091+08:00"
+      "fetchedAt": "2026-12-30T15:14:32.098+08:00",
+      "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T15:03:32.095+08:00",
+      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T15:03:32.095+08:00",
+      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +92,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T15:03:32.095+08:00",
+      "fetchedAt": "2026-12-30T15:14:32.102+08:00",
       "error": null
     }
   }
