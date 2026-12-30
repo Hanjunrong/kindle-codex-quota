@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T21:42:44.470+08:00",
+  "updatedAt": "2026-12-30T21:53:46.372+08:00",
   "weather": {
     "ok": true,
     "description": "阴",
     "iconKey": "cloudy",
-    "tempC": 0,
+    "tempC": 1,
     "feelsLikeC": -5,
-    "humidity": 38,
-    "windKph": 42,
+    "humidity": 37,
+    "windKph": 49,
     "windDir": "北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T21:42:14.130+08:00",
-    "fetchedAt": "2026-12-30T21:42:44.470+08:00",
+    "observedAt": "2026-12-30T21:51:14.367+08:00",
+    "fetchedAt": "2026-12-30T21:53:46.372+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T21:42:32.068+08:00",
+      "fetchedAt": "2026-12-30T21:53:32.202+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-31T02:42:44.000+08:00"
+          "resetAt": "2026-12-31T02:53:46.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T21:42:32.069+08:00",
+      "fetchedAt": "2026-12-30T21:53:32.203+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T21:42:32.073+08:00",
+      "fetchedAt": "2026-12-30T21:53:32.207+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T21:42:32.073+08:00",
+      "fetchedAt": "2026-12-30T21:53:32.207+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,13 +70,13 @@
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 53.1,
+          "usedPct": 55.7,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
           "group": "Gemini Models",
           "name": "5小时",
-          "usedPct": 58.4,
+          "usedPct": 71,
           "resetAt": "2026-12-31T01:30:13.000+08:00"
         },
         {
@@ -93,7 +93,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2026-12-30T21:42:32.073+08:00",
+      "fetchedAt": "2026-12-30T21:53:32.207+08:00",
       "error": null
     }
   }
