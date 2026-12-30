@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T13:13:47.598+08:00",
+  "updatedAt": "2026-12-30T13:24:47.000+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 0,
-    "feelsLikeC": -4,
-    "humidity": 35,
+    "tempC": 1,
+    "feelsLikeC": -3,
+    "humidity": 34,
     "windKph": 10,
-    "windDir": "东北风",
+    "windDir": "东东北风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T13:12:13.523+08:00",
-    "fetchedAt": "2026-12-30T13:13:47.598+08:00",
+    "observedAt": "2026-12-30T13:24:21.468+08:00",
+    "fetchedAt": "2026-12-30T13:24:47.024+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T13:13:31.857+08:00",
+      "fetchedAt": "2026-12-30T13:24:31.966+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -33,23 +33,23 @@ window.DASH_DATA = {
       "windows": [
         {
           "name": "5小时",
-          "usedPct": 58,
+          "usedPct": 81,
           "resetAt": "2026-12-30T15:04:13.000+08:00"
         },
         {
           "name": "周",
-          "usedPct": 9,
+          "usedPct": 13,
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:13:31.858+08:00",
+      "fetchedAt": "2026-12-30T13:24:31.968+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T13:13:31.863+08:00",
+      "fetchedAt": "2026-12-30T13:24:31.971+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T13:13:31.863+08:00",
+      "fetchedAt": "2026-12-30T13:24:31.971+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -70,7 +70,7 @@ window.DASH_DATA = {
         {
           "group": "Gemini Models",
           "name": "周",
-          "usedPct": 31.7,
+          "usedPct": 31.8,
           "resetAt": "2026-12-31T15:10:50.000+08:00"
         },
         {
@@ -92,7 +92,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T13:13:31.863+08:00",
+      "fetchedAt": "2026-12-30T13:24:31.971+08:00",
       "error": null
     }
   }
