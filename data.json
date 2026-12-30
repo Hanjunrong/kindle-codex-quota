@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:01:53.115+08:00",
+  "updatedAt": "2026-12-30T16:12:52.098+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@
     "windKph": 4,
     "windDir": "东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T16:00:13.542+08:00",
-    "fetchedAt": "2026-12-30T16:01:53.115+08:00",
+    "observedAt": "2026-12-30T16:12:15.800+08:00",
+    "fetchedAt": "2026-12-30T16:12:52.098+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T16:01:32.051+08:00",
+      "fetchedAt": "2026-12-30T16:12:32.081+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -45,13 +45,13 @@
       "fetchedAt": "2026-12-30T15:49:32.178+08:00",
       "error": "Codex app-server 查询超时",
       "stale": true,
-      "lastAttemptAt": "2026-12-30T16:01:32.053+08:00"
+      "lastAttemptAt": "2026-12-30T16:12:32.082+08:00"
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T16:01:32.056+08:00",
+      "fetchedAt": "2026-12-30T16:12:32.085+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -61,7 +61,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T16:01:32.057+08:00",
+      "fetchedAt": "2026-12-30T16:12:32.085+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -94,7 +94,7 @@
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:01:32.057+08:00",
+      "fetchedAt": "2026-12-30T16:12:32.085+08:00",
       "error": null
     }
   }
