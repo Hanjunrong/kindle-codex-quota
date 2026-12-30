@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2026-12-30T16:45:50.200+08:00",
+  "updatedAt": "2026-12-30T16:56:50.712+08:00",
   "weather": {
     "ok": true,
     "description": "多云",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 10,
     "windDir": "南东南风",
     "place": "北京朝阳",
-    "observedAt": "2026-12-30T16:45:17.857+08:00",
-    "fetchedAt": "2026-12-30T16:45:50.201+08:00",
+    "observedAt": "2026-12-30T16:54:13.830+08:00",
+    "fetchedAt": "2026-12-30T16:56:50.712+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2026-12-30T16:45:32.153+08:00",
+      "fetchedAt": "2026-12-30T16:56:32.419+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2026-12-30T21:45:49.000+08:00"
+          "resetAt": "2026-12-30T21:56:50.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-06T10:04:13.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:45:32.155+08:00",
+      "fetchedAt": "2026-12-30T16:56:32.420+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2026-12-30T16:45:32.158+08:00",
+      "fetchedAt": "2026-12-30T16:56:32.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2026-12-30T16:45:32.158+08:00",
+      "fetchedAt": "2026-12-30T16:56:32.424+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -92,7 +92,7 @@ window.DASH_DATA = {
           "resetAt": "2026-12-30T17:21:00.000+08:00"
         }
       ],
-      "fetchedAt": "2026-12-30T16:45:32.158+08:00",
+      "fetchedAt": "2026-12-30T16:56:32.424+08:00",
       "error": null
     }
   }
