@@ -1,5 +1,5 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T00:51:41.933+08:00",
+  "updatedAt": "2027-01-02T01:02:45.532+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@ window.DASH_DATA = {
     "windKph": 13,
     "windDir": "西西北风",
     "place": "北京朝阳",
-    "observedAt": "2027-01-02T00:51:21.855+08:00",
-    "fetchedAt": "2027-01-02T00:51:41.933+08:00",
+    "observedAt": "2027-01-02T01:00:21.981+08:00",
+    "fetchedAt": "2027-01-02T01:02:45.532+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2027-01-02T00:51:33.053+08:00",
+      "fetchedAt": "2027-01-02T01:02:32.918+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,22 +34,22 @@ window.DASH_DATA = {
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T05:51:41.000+08:00"
+          "resetAt": "2027-01-02T06:02:45.000+08:00"
         },
         {
           "name": "周",
           "usedPct": 0,
-          "resetAt": "2027-01-09T00:51:41.000+08:00"
+          "resetAt": "2027-01-09T01:02:45.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T00:51:33.054+08:00",
+      "fetchedAt": "2027-01-02T01:02:32.919+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2027-01-02T00:51:33.057+08:00",
+      "fetchedAt": "2027-01-02T01:02:32.922+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T00:51:33.057+08:00",
+      "fetchedAt": "2027-01-02T01:02:32.922+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -93,7 +93,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2027-01-02T00:51:33.057+08:00",
+      "fetchedAt": "2027-01-02T01:02:32.922+08:00",
       "error": null
     }
   }
