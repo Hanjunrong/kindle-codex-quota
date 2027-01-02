@@ -1,17 +1,17 @@
 window.DASH_DATA = {
-  "updatedAt": "2027-01-02T16:26:44.891+08:00",
+  "updatedAt": "2027-01-02T16:37:42.034+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
     "iconKey": "clear",
-    "tempC": 2,
-    "feelsLikeC": -2,
+    "tempC": 1,
+    "feelsLikeC": -3,
     "humidity": 27,
-    "windKph": 10,
-    "windDir": "西南风",
+    "windKph": 15,
+    "windDir": "南西南风",
     "place": "北京朝阳",
-    "observedAt": "2027-01-02T16:24:23.858+08:00",
-    "fetchedAt": "2027-01-02T16:26:44.891+08:00",
+    "observedAt": "2027-01-02T16:36:23.851+08:00",
+    "fetchedAt": "2027-01-02T16:37:42.034+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@ window.DASH_DATA = {
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2027-01-02T16:26:33.137+08:00",
+      "fetchedAt": "2027-01-02T16:37:33.166+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -42,14 +42,14 @@ window.DASH_DATA = {
           "resetAt": "2027-01-09T14:30:14.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T16:26:33.138+08:00",
+      "fetchedAt": "2027-01-02T16:37:33.167+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2027-01-02T16:26:33.142+08:00",
+      "fetchedAt": "2027-01-02T16:37:33.171+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@ window.DASH_DATA = {
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T16:26:33.142+08:00",
+      "fetchedAt": "2027-01-02T16:37:33.171+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@ window.DASH_DATA = {
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-02T21:26:37.000+08:00"
+          "resetAt": "2027-01-02T21:37:38.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -93,7 +93,7 @@ window.DASH_DATA = {
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2027-01-02T16:26:33.142+08:00",
+      "fetchedAt": "2027-01-02T16:37:33.171+08:00",
       "error": null
     }
   }
