@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:33:39.466+08:00",
+  "updatedAt": "2027-01-02T19:44:50.345+08:00",
   "weather": {
     "ok": true,
     "description": "晴",
@@ -10,8 +10,8 @@
     "windKph": 27,
     "windDir": "西南风",
     "place": "北京朝阳",
-    "observedAt": "2027-01-02T19:33:24.123+08:00",
-    "fetchedAt": "2027-01-02T19:33:39.466+08:00",
+    "observedAt": "2027-01-02T19:42:24.202+08:00",
+    "fetchedAt": "2027-01-02T19:44:50.345+08:00",
     "error": null
   },
   "quote": {
@@ -23,7 +23,7 @@
       "ok": false,
       "label": "Claude",
       "windows": [],
-      "fetchedAt": "2027-01-02T19:33:33.074+08:00",
+      "fetchedAt": "2027-01-02T19:44:33.151+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -34,7 +34,7 @@
         {
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:33:39.000+08:00"
+          "resetAt": "2027-01-03T00:44:50.000+08:00"
         },
         {
           "name": "周",
@@ -42,14 +42,14 @@
           "resetAt": "2027-01-09T14:30:14.000+08:00"
         }
       ],
-      "fetchedAt": "2027-01-02T19:33:33.075+08:00",
+      "fetchedAt": "2027-01-02T19:44:33.152+08:00",
       "error": null
     },
     "kimi": {
       "ok": false,
       "label": "Kimi",
       "windows": [],
-      "fetchedAt": "2027-01-02T19:33:33.078+08:00",
+      "fetchedAt": "2027-01-02T19:44:33.157+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -59,7 +59,7 @@
       "balance": null,
       "currency": "CNY",
       "detail": null,
-      "fetchedAt": "2027-01-02T19:33:33.078+08:00",
+      "fetchedAt": "2027-01-02T19:44:33.157+08:00",
       "error": "未启用",
       "disabled": true
     },
@@ -77,7 +77,7 @@
           "group": "Gemini Models",
           "name": "5小时",
           "usedPct": 0,
-          "resetAt": "2027-01-03T00:33:37.000+08:00"
+          "resetAt": "2027-01-03T00:44:40.000+08:00"
         },
         {
           "group": "Claude and GPT models",
@@ -93,7 +93,7 @@
           "detailText": "↻ 5小时刷新"
         }
       ],
-      "fetchedAt": "2027-01-02T19:33:33.078+08:00",
+      "fetchedAt": "2027-01-02T19:44:33.157+08:00",
       "error": null
     }
   }
